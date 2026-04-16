@@ -1,0 +1,11 @@
+{
+"configuration":
+[
+{"option":"database_status","monitor":"yes","report":"yes"},
+{"option":"database_size","monitor":"yes","report":"yes"},
+{"option":"rman","monitor":"yes","report":"yes"},
+{"option":"users_status","monitor":"yes","report":"yes"},
+{"option":"invalid_objects","monitor":"yes","report":"yes"},
+{"option":"disabled_job","monitor":"yes","report":"yes"}
+]
+}
